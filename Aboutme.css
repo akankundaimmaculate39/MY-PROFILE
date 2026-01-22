@@ -1,0 +1,90 @@
+.queen {
+    background-color: aqua;
+    width: 50%;
+    height: 50px;
+    margin: auto;
+    margin-bottom: 20px;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+.immy {
+    background-color: cornflowerblue;
+    height: 100%;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.dora{
+    background-color: bisque;
+    height: 100%;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.bena{
+    background-color: cadetblue;
+    height: 100%;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.king {
+    background-color: aqua;
+    width: 50%;
+    height: 610px;
+    margin: auto;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+.miss{
+    background-color: beige;
+    float: left;
+    height: 600px;
+    width: 49%;
+}
+.concu{
+    float: right;
+    width: 49%;
+    height: 600px;
+    background-color: burlywood;
+    float: right;
+    
+}
+.nina{
+    float: top;
+    background-color: aqua;
+    height:340px ;
+    width: 100%;
+    margin-bottom: 10px;
+}
+.magie{
+    height: 250px;
+    width: 100%;
+    background-color: aqua;
+    
+
+}
+.princess {
+    background-color: aqua;
+    width: 50%;
+    height: 150px;
+    margin: auto;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;
+}
+.prince {
+    padding-top: 8px;
+    padding-left: 10px;
+    padding-bottom: 10px;
+    background-color: cornsilk;
+    width: 50%;
+    height: 50px;
+    margin: auto;
+    margin-bottom: 30px;
+    text-align: center;
+    
+}

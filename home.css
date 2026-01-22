@@ -1,0 +1,61 @@
+.julie{
+    height: 50px;
+    width: 50%;
+    margin: auto;
+    margin-bottom: 20px;
+    background-color: mediumslateblue;
+    padding-left: 20px;
+}
+.luca{
+    background-color: aqua;
+    height: 100%;
+}
+.loui{
+    background-color: antiquewhite;
+    height: 100%;
+}
+.pera{
+    background-color: cornflowerblue;
+    height: 100%;
+}
+.caro{
+    height:200px ;
+    width: 50%;
+    background-color: darkseagreen;
+    margin: auto;
+    background-color: beige;
+    padding-left: 20px;
+}
+.idi{
+    height: 50px;
+    width: 49%;
+    float: left;
+    background-color: antiquewhite;
+}
+.praise{
+    height:200px ;
+    background-color: aqua;
+    padding-left: 20px;
+    width:50% ;
+    margin: auto;
+   
+}
+.eddy{
+    height:200px;
+    background-color: aquamarine;
+    width: 50%;
+    margin: auto;
+    padding-left: 20px;
+    margin-bottom: 20px;
+    
+}
+.glory{
+    height: 50px;
+    width: 50%;
+    background-color: darkkhaki;
+    margin: auto;
+    padding-top: 20px;
+    padding-left: 20px;
+
+}
+
